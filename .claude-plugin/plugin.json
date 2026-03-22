@@ -1,0 +1,23 @@
+{
+  "name": "xql-b2b-marketing",
+  "version": "1.0.0",
+  "description": "Complete B2B marketing skills library for software development companies and B2B SaaS. 29 specialized skills covering content, paid media, SEO/AEO, research, positioning, outreach, and strategy.",
+  "author": {
+    "name": "XQL Group",
+    "homepage": "https://xql.group"
+  },
+  "repository": "https://github.com/xql-group/xql-b2b-marketing",
+  "keywords": [
+    "b2b-marketing",
+    "content-marketing",
+    "seo",
+    "aeo",
+    "paid-social",
+    "linkedin",
+    "meta-ads",
+    "positioning",
+    "demand-generation",
+    "saas-marketing",
+    "fractional-cmo"
+  ]
+}
